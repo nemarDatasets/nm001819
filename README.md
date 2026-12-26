@@ -29,3 +29,11 @@ Each run retains the 14 EEG channels in microvolts, GYROX, GYROY and the INTERPO
 Li et al. (2021), experimental methods, https://doi.org/10.7717/peerj.12027
 
 > All subjects had given written informed consent before the experiment. The study was approved by the Scientific Research Ethics and Technology Safety committee of Northeast Electric Power University.
+
+## Channel count and directory layout
+
+- **Channels per recording:** 17 channels per recording (verified from `*_channels.tsv` sidecars).
+- **Directory layout:**
+  - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and license.
+  - `sub-*/`: subject directories containing BIDS recordings, sidecars, channel tables, and event tables.
+  - `derivatives/neuralreport/`: automated signal-quality report tracked in regular Git.
