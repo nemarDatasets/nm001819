@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor imagery EEG data of the same joint",
-  "description": "Three-class motor imagery EEG recorded from seven participants using a 14-channel Emotiv EPOC+ headset sampled at 128 Hz. Participants imagined shoulder abduction, extension, or flexion, supporting brain-computer interface research on discriminating motor imagery states within the same joint. The dataset contains 427 short BrainVision recordings converted to BIDS from a Zenodo deposit.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC+ headset (14 electrodes, international 10-20 system, 128 Hz, CMS/DRL references) while participants imagined shoulder abduction, extension, or flexion. Recordings of 4-6 seconds were converted from EDF/CSV files to BrainVision format, retaining 14 EEG channels in microvolts, two gyroscope channels and an interpolation flag, without filtering, re-referencing or resampling.",
+  "description": "Three-class motor imagery EEG recorded from seven participants using a consumer-grade Emotiv EPOC+ headset (14 electrodes, 128 Hz). Participants imagined shoulder abduction, extension, or flexion, targeting brain-computer interface classification of different motor imagery states of the same joint. The dataset contains 427 short BrainVision recordings converted to BIDS from a Zenodo deposit.",
+  "methods_description": "EEG was acquired with an Emotiv EPOC+ headset (14 channels, international 10-20 system, 128 Hz, CMS/DRL references) while participants imagined shoulder abduction, extension, or flexion following randomized cues. Original EDF/CSV files were converted to BrainVision format, retaining EEG channels in microvolts, gyroscope channels and an interpolation flag, without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,7 +64,7 @@
     "eeg"
   ],
   "sizes": [
-    "36 B (1 files)"
+    "18.56 MB (428 files)"
   ],
   "formats": [
     ".eeg",
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bd16c671a34ae3e7d309838f3c8984ae64c6f3be88fce966193a71eb9025ca16"
+  "source_hash": "86c48f24ae25b1630cdea7e51e08691277e813dc065963cc60b55a7973ee547c"
 }
