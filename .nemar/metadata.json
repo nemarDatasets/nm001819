@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jixian Li": {},
+    "Shan Gaun": {},
+    "Fuwang Wang": {},
+    "Zhen Yuan": {},
+    "Xiaogang Kang": {},
+    "Bin Lu": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4699203",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7717/peerj.12027",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001819",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001819",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Motor imagery EEG data of the same joint",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Three-class motor imagery EEG recorded from seven participants imagining shoulder abduction, extension, or flexion of the same joint. Data were acquired with a 14-channel Emotiv EPOC+ headset at 128 Hz and converted to BIDS-organized BrainVision recordings (427 runs in total). The dataset supports research on brain-computer interface classification of motor imagery states within a single joint.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC+ headset (14 electrodes, international 10-20 system, 128 Hz, CMS/DRL references) while participants imagined shoulder abduction, extension or flexion. Runs of roughly four to six seconds were converted from EDF and CSV files to BrainVision format, retaining 14 EEG channels in microvolts, GYROX, GYROY and an INTERPOLATED flag, without filtering, re-referencing or resampling.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "shoulder joint"
+    },
+    {
+      "term": "Emotiv EPOC+"
+    }
+  ],
+  "source_hash": "bd63dd975114e7e0e1365e3ee0cbe5b7130c59ee2f151fcb3a057fae17a51c96"
+}
