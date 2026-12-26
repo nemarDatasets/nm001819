@@ -1,0 +1,14 @@
+{
+  "TaskName": "motorimagery",
+  "SamplingFrequency": 128,
+  "EEGChannelCount": 14,
+  "MiscChannelCount": 3,
+  "EEGReference": "Emotiv EPOC+ device reference (CMS/DRL)",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "Emotiv",
+  "ManufacturersModelName": "EPOC+",
+  "EEGPlacementScheme": "10-20",
+  "RecordingType": "continuous",
+  "RecordingDuration": 5.0
+}
