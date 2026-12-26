@@ -37,3 +37,9 @@ Li et al. (2021), experimental methods, https://doi.org/10.7717/peerj.12027
   - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and license.
   - `sub-*/`: subject directories containing BIDS recordings, sidecars, and channel tables (no events.tsv tables are included).
   - `derivatives/neuralreport/`: automated signal-quality report tracked in regular Git.
+
+## Channel quality and constant-signal annotations
+
+- All 427 recordings were scanned for constant/flat channels (`std == 0` or `ptp == 0`).
+- **`sub-07_task-motorimagery_run-11`:** channel `T8` has a constant signal and is marked `status=bad` (`status_description=constant signal`) in its `*_channels.tsv`.
+- **All 427 recordings:** the `INTERPOLATED` channel is constant and is marked `status=bad` (`status_description=constant signal`) in every `*_channels.tsv`. All other channels are marked `status=good` (`status_description=n/a`).
