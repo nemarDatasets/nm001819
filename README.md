@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001819-blue)](https://doi.org/10.82901/nemar.nm001819)
+
 # Motor imagery EEG data of the same joint
 
 Three-class motor imagery EEG from seven participants, recorded with an Emotiv EPOC+ headset (14 EEG electrodes, international 10-20 system, 128 Hz), with CMS and DRL reference electrodes. The task involved imagining shoulder abduction, extension or flexion.
