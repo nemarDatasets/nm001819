@@ -1,0 +1,1 @@
+9be063b0-b49a-4622-b49c-f93c12cd70a2 autoenable=true bucket=nemar datacenter=us-east-2 encryption=none fileprefix=prepublish/nm001819/objects/ host=s3.amazonaws.com name=nemar-s3 partsize=1GiB port=80 protocol=https publicurl=https://nemar.s3.us-east-2.amazonaws.com signature=v4 storageclass=STANDARD type=S3 timestamp=1798287080s
