@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor imagery EEG data of the same joint",
-  "description": "Three-class motor imagery EEG recorded from seven participants who imagined shoulder abduction, extension or flexion of the same joint. Data were acquired with a 14-channel Emotiv EPOC+ headset at 128 Hz and converted to BIDS from a Zenodo deposit. The dataset supports brain-computer interface research on discriminating motor imagery states within a single joint.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC+ headset (14 electrodes, international 10-20 system, 128 Hz, CMS/DRL references) while participants imagined shoulder abduction, extension or flexion in short 4-6 s runs. Recordings were converted from EDF and CSV files to BrainVision format, retaining 14 EEG channels in microvolts, gyroscope channels and an interpolation flag, without filtering, re-referencing or resampling.",
+  "description": "Three-class motor imagery EEG recorded from seven participants using a 14-channel Emotiv EPOC+ headset sampled at 128 Hz. Participants imagined shoulder abduction, extension, or flexion, supporting brain-computer interface research on discriminating motor imagery states within the same joint. The dataset contains 427 short BrainVision recordings converted to BIDS from a Zenodo deposit.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC+ headset (14 electrodes, international 10-20 system, 128 Hz, CMS/DRL references) while participants imagined shoulder abduction, extension, or flexion. Recordings of 4-6 seconds were converted from EDF/CSV files to BrainVision format, retaining 14 EEG channels in microvolts, two gyroscope channels and an interpolation flag, without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,16 +22,18 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "shoulder joint"
     },
     {
       "term": "Emotiv EPOC+"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -71,7 +73,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "0dd76c75494202d714b08b32bdc51aa113ee8a8c1849fb4e620f039b87d3f5e3"
+  "source_hash": "bd16c671a34ae3e7d309838f3c8984ae64c6f3be88fce966193a71eb9025ca16"
 }
